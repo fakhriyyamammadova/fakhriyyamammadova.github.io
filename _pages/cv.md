@@ -57,9 +57,9 @@ Skills and expertise
 
 Honors and awards
 ======
-* **EE Academy Achievement Scholarship**, KAIST, 2025 — awarded to the top four academically outstanding students in the department.
-* **Global Leadership Award (Creativity category)**, KAIST, 2025 — awarded for creative problem-solving and leadership, given to the top 0.42% of KAIST students.
-* **College of Engineering Leadership Award (Research Excellence category)**, KAIST, 2024 — awarded to the top 0.35% of College of Engineering students for leadership across multiple categories.
+* **EE Academy Achievement Scholarship**, KAIST, 2025 — Awarded to the top ~0.13% (4 out of 3000) academically outstanding students within the School of Electrical Engineering.
+* **Global Leadership Award (Creativity category)**, KAIST, 2025 — Awarded for creative problem-solving and leadership, given to the top ~0.05% (6 out of 12000) of KAIST students.
+* **College of Engineering Leadership Award (Research Excellence category)**, KAIST, 2024 — Awarded to the top ~0.31% (11 out of 3500) of the College of Engineering students for leadership across multiple categories.
 
 Languages
 ======
